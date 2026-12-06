@@ -322,6 +322,66 @@
           }
         ]
       }
+    },
+    "0.12.0": {
+      "zh": {
+        "headline": "画布接上任意 AI 宿主",
+        "items": [
+          {
+            "icon": "hub",
+            "tone": "blue",
+            "title": "全宿主接入",
+            "text": "任意 AI 宿主经 MCP 互通"
+          },
+          {
+            "icon": "external",
+            "tone": "green",
+            "title": "网页画布",
+            "text": "不装插件，浏览器里编排运行"
+          },
+          {
+            "icon": "terminal",
+            "tone": "gold",
+            "title": "命令行入口",
+            "text": "mcp、studio、import 等命令"
+          },
+          {
+            "icon": "cube",
+            "tone": "teal",
+            "title": "开箱预设",
+            "text": "破甲制作 v3 装完即跑"
+          }
+        ]
+      },
+      "en": {
+        "headline": "Workflows on any AI host",
+        "items": [
+          {
+            "icon": "hub",
+            "tone": "blue",
+            "title": "Every AI host",
+            "text": "One MCP for every host"
+          },
+          {
+            "icon": "external",
+            "tone": "green",
+            "title": "Web canvas",
+            "text": "Runs in any browser, no DSH"
+          },
+          {
+            "icon": "terminal",
+            "tone": "gold",
+            "title": "CLI entry",
+            "text": "mcp, studio, import and more"
+          },
+          {
+            "icon": "cube",
+            "tone": "teal",
+            "title": "Ready preset",
+            "text": "v3 preset, ready out of box"
+          }
+        ]
+      }
     }
   }
 }
