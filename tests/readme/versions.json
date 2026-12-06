@@ -95,6 +95,17 @@
         "title": "Smooth at scale",
         "lines": ["400 steps at 60fps", "Opens twice as fast"]
       }
+    },
+    {
+      "version": "0.12.0",
+      "zh": {
+        "title": "全宿主接入",
+        "lines": ["任意AI宿主接入", "浏览器里就能编排"]
+      },
+      "en": {
+        "title": "Any AI host",
+        "lines": ["MCP for every AI host", "Runs in any browser"]
+      }
     }
   ]
 }

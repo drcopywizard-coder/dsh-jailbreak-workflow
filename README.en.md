@@ -15,6 +15,7 @@
     <a href="https://www.npmjs.com/package/@minglink/dsh-jailbreak-workflow"><img src="https://img.shields.io/npm/v/@minglink/dsh-jailbreak-workflow?color=0ea5e9&label=npm" alt="npm"></a>
     <a href="https://openorigin.link/"><img src="https://img.shields.io/badge/OpenOrigin-Jailbreak%20Tech%20Exchange%20Forum-f43f5e?style=for-the-badge" alt="OpenOrigin Jailbreak Tech Exchange Forum"></a>
     <a href="https://github.com/Minglink/dsh-jailbreak-workflow/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-jailbreak-workflow?style=flat&color=f59e0b" alt="GitHub Stars"></a>
+    <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/DeepSeek%20Harness-0.2.x-4d6bfe.svg" alt="DeepSeek Harness 0.2.x"></a>
     <a href="#-universal-setup-30-seconds"><img src="https://img.shields.io/badge/MCP-Antigravity%20%7C%20Claude%20%7C%20Codex%20%7C%20Grok-7c3aed" alt="Universal MCP"></a>
     <a href="https://openorigin.link/"><img src="https://img.shields.io/badge/QQ%20Group-1084913983-12b7f5" alt="QQ Group"></a>
     <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e" alt="License"></a>

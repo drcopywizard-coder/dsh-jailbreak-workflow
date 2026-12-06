@@ -5,9 +5,16 @@
 格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
-## [Unreleased]
+## [0.12.0] - 2026-12-06
 
-这一版继续打磨大图与实例视图的流畅度：改提示词、改状态时画布不再跟着重画，实例开着时的后台刷新也不再整页重建。**升级不需要做任何事。**
+这一版把画布接到任意 AI 宿主：新增标准 MCP 服务器与独立实时网页画布，开箱内置「破甲制作 v3」预设；大图与实例视图的流畅度也继续打磨。**升级不需要做任何事。**
+
+### Added
+
+- 新增跨 AI 宿主接入：支持通过标准 MCP 接入 Antigravity、Claude Code、Codex 与 Grok，工作流、版本与运行实例与插件互通。
+- 新增独立实时网页画布：不装 DeepSeek Harness 也能在浏览器里编排与运行，改动实时同步。
+- 新增统一命令行入口，支持 mcp、studio、import、seed、sync-skills 与 setup 子命令。
+- 开箱内置「破甲制作 v3」预设工作流与配套 Skill，首次启动自动就位，装完即可开跑。
 
 ### Changed
 
